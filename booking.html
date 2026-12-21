@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>احجز الآن | لمسة عافية</title>
+  <meta name="description" content="اختر القسم والخدمة وطريقة الحجز، وأكّد جلستك في لمسة عافية بسهولة.">
+  <meta name="theme-color" content="#060606">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700&family=Lama+Sans:wght@300;500;600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="لمسة عافية - الرئيسية">
+      <img src="assets/icons/logo.svg" alt="لمسة عافية" width="74" height="74">
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="index.html#services">خدماتنا</a>
+      <a href="men.html">رجالي</a>
+      <a href="women.html">نسائي</a>
+      <a href="home-visit.html">منزلي</a>
+      <a href="booking.html" class="nav-book-mobile">احجز الآن</a>
+    </nav>
+    <a href="booking.html" class="btn btn-gold header-book">احجز الآن</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="القائمة" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero hero-inner" id="home">
+  <div class="hero-bg"><img src="assets/img/booking-hero.png" alt="" fetchpriority="high"></div>
+  <div class="container hero-content">
+    <h1 class="hero-title" data-hero style="--d:.15s">احجز لحظتك الخاصة الآن</h1>
+    <p class="hero-lead" data-hero style="--d:.3s">اختار خدمتك وحدد الوقت المناسب لك بكل سهولة، واستعد لتجربة استرخاء وعناية متكاملة تليق بك</p>
+    <div class="hero-actions" data-hero style="--d:.45s">
+      <a href="#" class="btn btn-outline" data-wa="مرحباً، أود الحجز في لمسة عافية">
+        <img src="assets/icons/icon0.svg" alt="" width="19" height="19"><span>تواصل واتساب</span>
+      </a>
+      <a href="#steps" class="btn btn-gold">احجز جلستك الآن</a>
+    </div>
+  </div>
+</section>
+
+<section class="page-section" id="steps">
+  <div class="container">
+    <h2 class="sec-title center" data-reveal>احجز الآن</h2>
+    <p class="sec-sub" data-reveal style="--d:.1s">اختر طريقة الحجز المناسبة لك واستمتع بتجربة استرخاء مميزة</p>
+
+    <div class="steps" style="margin-top:56px">
+      <div class="step" id="step-1">
+        <div class="step-head"><span class="step-num">1</span><h3 class="step-title">اختر القسم</h3></div>
+        <div class="pick-grid cats" id="catGrid">
+          <button type="button" class="pick" data-cat="men" aria-pressed="false">رجالي</button>
+          <button type="button" class="pick" data-cat="women" aria-pressed="false">نسائي</button>
+          <button type="button" class="pick" data-cat="home" aria-pressed="false">منزلي</button>
+        </div>
+      </div>
+
+      <div class="step" id="step-2">
+        <div class="step-head"><span class="step-num">2</span><h3 class="step-title">اختر الخدمة</h3></div>
+        <div class="pick-grid svcs" id="svcGrid"></div>
+        <p class="pick-note" id="svcNote">خدمات التجميل (واكس، ميك اب، رموش...) بتظهر عند اختيار قسم نسائي أو منزلي.</p>
+      </div>
+
+      <div class="step" id="step-3">
+        <div class="step-head"><span class="step-num">3</span><h3 class="step-title">مواعيد العمل</h3></div>
+        <p class="hours">المراكز متاحة 24/7 على مدار الاسبوع ويمكنك الحجز في أي وقت يناسبك<br>يوم الجمعة يبدأ العمل بعد صلاة الجمعة مباشرة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans-wrap" id="booking">
+  <div class="container">
+    <h2 class="sec-title center" data-reveal>اختر طريقة الحجز</h2>
+    <div class="pick-summary" id="pickSummary" style="margin-top:34px">اختر القسم والخدمة فوق، وهنجهّز لك رسالة الحجز على واتساب جاهزة.</div>
+    <div class="booking-grid">
+      <article class="plan plan-dark" data-reveal style="--d:0s">
+        <span class="plan-icon"><img src="assets/icons/icon9.svg" alt=""></span>
+        <h3 class="plan-title gold">الدفع في المكان</h3>
+        <p class="plan-lead">احجز الآن وادفع عند الوصول إلى المركز</p>
+        <div class="plan-info">
+          <p><img src="assets/icons/icon10.svg" alt=""><span><b>الحجز بدون دفع :</b>العرض غير متاح عند الحجز بدون سداد، ويقتصر خصم 15٪ على الدفع الإلكتروني فقط.</span></p>
+          <p><img src="assets/icons/icon11.svg" alt=""><span>مرونة في الدفع</span></p>
+        </div>
+        <div class="plan-warn"><img src="assets/icons/icon12.svg" alt=""><span>الحجز غير مؤكد ويعتمد على توفر المواعيد</span></div>
+        <a href="#" class="plan-btn plan-btn-gold" data-wa="مرحباً، أود الحجز مع الدفع في المكان" data-plan="in">احجز الآن</a>
+      </article>
+      <article class="plan plan-gold" data-reveal style="--d:.15s">
+        <span class="plan-badge"><img src="assets/icons/icon17.svg" alt=""><b>الأفضل</b><img src="assets/icons/icon18.svg" alt=""></span>
+        <span class="plan-icon plan-icon-soft"><img src="assets/icons/icon13.svg" alt=""></span>
+        <h3 class="plan-title">الحجز عبر الموقع</h3>
+        <p class="plan-lead">استمتع بخصم 15٪ عند السداد الكامل عبر الموقع</p>
+        <ul class="plan-list">
+          <li><span class="tick"><img src="assets/icons/icon14.svg" alt=""></span>تأكيد فوري</li>
+          <li><span class="tick"><img src="assets/icons/icon15.svg" alt=""></span>أولوية في الحجز</li>
+          <li><span class="tick"><img src="assets/icons/icon16.svg" alt=""></span>عروض وخصومات 🎁</li>
+        </ul>
+        <a href="#" class="plan-btn plan-btn-white" data-wa="مرحباً، أود الحجز والدفع عبر الموقع للاستفادة من خصم 15٪" data-plan="online">ادفع واحجز الآن</a>
+        <small>يتم تأكيد الحجز بعد الدفع</small>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="f-col">
+        <h3>تابعنا</h3>
+        <div class="socials">
+          <a href="#" data-social="instagram" aria-label="انستغرام" target="_blank" rel="noopener"><img src="assets/icons/icon19.svg" alt=""></a>
+          <a href="#" data-social="facebook" aria-label="فيسبوك" target="_blank" rel="noopener"><img src="assets/icons/icon20.svg" alt=""></a>
+          <a href="#" data-social="tiktok" aria-label="تيك توك" target="_blank" rel="noopener"><img src="assets/icons/icon21.svg" alt=""></a>
+          <a href="#" data-social="snapchat" aria-label="سناب شات" target="_blank" rel="noopener"><img src="assets/icons/icon22.svg" alt=""></a>
+        </div>
+        <a href="#" class="wa-pill" data-wa="مرحباً، أود الاستفسار عن خدماتكم">
+          <img src="assets/icons/icon23.svg" alt="" width="25" height="25"><span>تواصل واتساب</span>
+        </a>
+      </div>
+      <div class="f-col">
+        <h3>تواصل معنا</h3>
+        <ul class="contact-list">
+          <li><img src="assets/icons/icon24.svg" alt=""><a href="#" id="footerPhone" dir="ltr">+966 XX XXX XXXX</a></li>
+          <li><img src="assets/icons/icon25.svg" alt=""><a href="#" id="footerMail">info@l3afia.com</a></li>
+          <li><img src="assets/icons/icon26.svg" alt=""><span>المملكة العربية السعودية</span></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>روابط سريعة</h3>
+        <ul class="quick-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="index.html#services">خدماتنا</a></li>
+          <li><a href="index.html#about">من نحن</a></li>
+          <li><a href="booking.html">احجز الآن</a></li>
+        </ul>
+      </div>
+      <div class="f-col f-brand">
+        <img src="assets/icons/logo-footer.svg" alt="لمسة عافية" width="136" height="136">
+        <p>نقدم لك تجربة استرخاء متكاملة تجمع بين الراحة الجسدية والهدوء النفسي بأيدي خبراء متخصصين.</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 L3AFIA - العافية. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>
